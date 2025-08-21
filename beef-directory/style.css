@@ -1,0 +1,208 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root \{\
+    --primary-blue: #0a4d68;\
+    --light-blue: #088395;\
+    --primary-grey: #f0f0f0;\
+    --dark-grey: #333;\
+    --gold-highlight: #ffc436;\
+\}\
+\
+body \{\
+    font-family: 'Roboto', sans-serif;\
+    margin: 0;\
+    background-color: var(--primary-grey);\
+    color: var(--dark-grey);\
+    line-height: 1.6;\
+\}\
+\
+header \{\
+    background-color: var(--primary-blue);\
+    color: white;\
+    padding: 1rem 2rem;\
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);\
+\}\
+\
+.header-content \{\
+    display: flex;\
+    align-items: center;\
+    justify-content: center;\
+    gap: 20px;\
+\}\
+\
+.header-image \{\
+    max-height: 100px;\
+    border-radius: 8px;\
+\}\
+\
+.title-container h1 \{\
+    margin: 0;\
+    font-size: 2.5rem;\
+    color: var(--gold-highlight);\
+\}\
+\
+nav \{\
+    text-align: center;\
+    margin-top: 1rem;\
+\}\
+\
+nav button \{\
+    background: none;\
+    border: 2px solid var(--gold-highlight);\
+    color: var(--gold-highlight);\
+    padding: 10px 20px;\
+    margin: 0 10px;\
+    font-size: 1rem;\
+    cursor: pointer;\
+    transition: all 0.3s ease;\
+    border-radius: 5px;\
+\}\
+\
+nav button.active, nav button:hover \{\
+    background-color: var(--gold-highlight);\
+    color: var(--primary-blue);\
+\}\
+\
+main \{\
+    padding: 2rem;\
+    max-width: 1200px;\
+    margin: 0 auto;\
+\}\
+\
+.content-section \{\
+    display: none;\
+    background: white;\
+    padding: 2rem;\
+    border-radius: 8px;\
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);\
+\}\
+\
+.content-section.active \{\
+    display: block;\
+\}\
+\
+h2 \{\
+    color: var(--primary-blue);\
+    border-bottom: 3px solid var(--light-blue);\
+    padding-bottom: 10px;\
+    margin-bottom: 1.5rem;\
+\}\
+\
+#map-container \{\
+    border: 5px solid var(--primary-blue);\
+    border-radius: 8px;\
+    padding: 5px;\
+    margin-bottom: 1.5rem;\
+\}\
+\
+#map \{\
+    height: 500px;\
+    width: 100%;\
+\}\
+\
+#show-beefs-btn \{\
+    display: block;\
+    width: 100%;\
+    padding: 15px;\
+    font-size: 1.2rem;\
+    background-color: var(--gold-highlight);\
+    color: var(--primary-blue);\
+    border: none;\
+    border-radius: 5px;\
+    cursor: pointer;\
+    margin-bottom: 1.5rem;\
+    transition: background-color 0.3s;\
+\}\
+\
+#show-beefs-btn:hover \{\
+    background-color: #e6b02a;\
+\}\
+\
+#locations-list li \{\
+    list-style: none;\
+    padding: 10px;\
+    border-bottom: 1px solid #ddd;\
+\}\
+\
+/* Form Styles */\
+#beef-report-form \{\
+    margin-top: 2rem;\
+    border-top: 2px solid var(--primary-grey);\
+    padding-top: 1.5rem;\
+\}\
+\
+#beef-report-form input, #beef-report-form textarea \{\
+    width: 100%;\
+    padding: 10px;\
+    margin-bottom: 1rem;\
+    border: 1px solid #ccc;\
+    border-radius: 5px;\
+\}\
+\
+#beef-report-form button \{\
+    padding: 10px 20px;\
+    background-color: var(--light-blue);\
+    color: white;\
+    border: none;\
+    cursor: pointer;\
+    border-radius: 5px;\
+\}\
+\
+#reports-list .report \{\
+    background: #f9f9f9;\
+    padding: 15px;\
+    margin-bottom: 10px;\
+    border-left: 5px solid var(--gold-highlight);\
+    border-radius: 5px;\
+\}\
+#reports-list .report strong \{\
+    color: var(--primary-blue);\
+\}\
+\
+/* Modal Styles */\
+.modal \{\
+    display: none; \
+    position: fixed;\
+    z-index: 1000;\
+    left: 0;\
+    top: 0;\
+    width: 100%;\
+    height: 100%;\
+    overflow: auto;\
+    background-color: rgba(0,0,0,0.5);\
+\}\
+\
+.modal-content \{\
+    background-color: #fefefe;\
+    margin: 15% auto;\
+    padding: 30px;\
+    border: 5px solid var(--gold-highlight);\
+    width: 80%;\
+    max-width: 500px;\
+    text-align: center;\
+    border-radius: 10px;\
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);\
+    font-size: 1.5rem;\
+    color: red;\
+    font-weight: bold;\
+\}\
+\
+.modal-content button \{\
+    padding: 10px 25px;\
+    margin: 10px;\
+    font-size: 1rem;\
+    cursor: pointer;\
+\}\
+\
+footer \{\
+    text-align: center;\
+    padding: 1rem;\
+    margin-top: 2rem;\
+    background-color: var(--dark-grey);\
+    color: white;\
+\}}
