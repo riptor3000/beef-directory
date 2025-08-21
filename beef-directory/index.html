@@ -1,81 +1,66 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.6">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Best North Shore Beef Directory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;The Best North Shore Beef Directory&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="style.css"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="header-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;img src="header-image.png" alt="Header Image" class="header-image"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="title-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1&gt;The Best North Shore Beef Directory&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;nav&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="find-beef-tab" class="active"&gt;Finding Beefs&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="talk-beef-tab"&gt;Talkin' About Beefs&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/nav&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;main&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="finding-beefs" class="content-section active"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Find The Best Beefs&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="map-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="map"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="show-beefs-btn"&gt;Show Me The Beefs!&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul id="locations-list"&gt;&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="talkin-about-beefs" class="content-section"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Talkin' About Beefs&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="beef-reports-display"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3&gt;Latest Beef Reports:&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="reports-list"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="beef-report-form"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3&gt;Submit Your Own Beef Report&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="reporter-name" placeholder="Your Name" required&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;textarea id="beef-report" placeholder="Your Beef Report..." required&gt;&lt;/textarea&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button type="submit"&gt;Submit Report&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="popup-modal" class="modal"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;DO YOU LIKE ROAST BEEF?&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="popup-yes"&gt;Yes&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="popup-no"&gt;No&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;&amp;copy; 2024 The Best North Shore Beef Directory&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDXJzfsniibUroHElBedxX1lj4vts16W5I&amp;callback=initMap" async defer&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="script.js"&gt;&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+    <header>
+        <div class="header-content">
+            <img src="header-image.png" alt="Header Image" class="header-image">
+            <div class="title-container">
+                <h1>The Best North Shore Beef Directory</h1>
+            </div>
+        </div>
+        <nav>
+            <button id="find-beef-tab" class="active">Finding Beefs</button>
+            <button id="talk-beef-tab">Talkin' About Beefs</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="finding-beefs" class="content-section active">
+            <h2>The Best Beefs</h2>
+            <p>Here are some of the top-rated roast beef spots on the North Shore:</p>
+            <ul id="locations-list">
+                <li>Bella's Roast Beef in North Andover, Massachusetts</li>
+                <li>Harrison's Roast Beef in North Andover, Massachusetts</li>
+                <li>Londi's in Peabody, Massachusetts</li>
+                <li>Anthony's in Reading, Massachusetts</li>
+            </ul>
+        </section>
+
+        <section id="talkin-about-beefs" class="content-section">
+            <h2>Talkin' About Beefs</h2>
+            <div id="beef-reports-display">
+                <h3>Latest Beef Reports:</h3>
+                <div id="reports-list"></div>
+            </div>
+            <form id="beef-report-form">
+                <h3>Submit Your Own Beef Report</h3>
+                <input type="text" id="reporter-name" placeholder="Your Name" required>
+                <textarea id="beef-report" placeholder="Your Beef Report..." required></textarea>
+                <button type="submit">Submit Report</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="popup-modal" class="modal">
+        <div class="modal-content">
+            <p>DO YOU LIKE ROAST BEEF?</p>
+            <button id="popup-yes">Yes</button>
+            <button id="popup-no">No</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 The Best North Shore Beef Directory</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
